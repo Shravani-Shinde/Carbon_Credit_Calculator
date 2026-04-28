@@ -113,19 +113,6 @@ npm run dev
 
 ---
 
-##  Demo Accounts
-
-| Role                    | Email                   | Password    |
-|-------------------------|-------------------------|-------------|
-| **Admin**               | admin@carbon.gov        | admin123    |
-| **General User**        | rahul@gmail.com         | user123     |
-| **General User**        | priya@gmail.com         | user123     |
-| **Organization**        | eco@tatamotors.com      | org123      |
-| **Organization**        | csr@infosys.com         | org123      |
-| **Environmental Analyst**| analyst@enviro.in      | analyst123  |
-| **Govt Authority**      | authority@cpcb.gov.in   | auth123     |
-
----
 
 ##  Project Structure
 
